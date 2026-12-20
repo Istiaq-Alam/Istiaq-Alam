@@ -160,7 +160,7 @@ commit y9z0a1b  [CONTEST TRAINER]               Programming contest management w
      <a href="https://github.com/Istiaq-Alam/Flappy-Birds-Game.git"> <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Istiaq-Alam&repo=Flappy-Birds-Game&theme=github_dark" /> </a>
     </td>
     <td>
-     <a href="https://ndubcc.pages.dev"> <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Istiaq-Alam&repo=NDUBCC&theme=github_dark" /> </a>
+     <a href="https://walletplanner.pages.dev/info"> <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=Istiaq-Alam&repo=WalletPlanner&theme=github_dark" /> </a>
     </td>
     </tr>
 </table>
